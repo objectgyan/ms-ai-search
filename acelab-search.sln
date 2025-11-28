@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "acelab-ai-search", "acelab-ai-search", "{5F23D03F-C644-8F64-0B15-C539DEA5AB40}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{39BD3362-FBB9-D391-C258-42CE4890B5B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api", "acelab-ai-search\src\Api\Api.csproj", "{8134475D-43C4-8187-26CA-A6938F8A4227}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8134475D-43C4-8187-26CA-A6938F8A4227}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8134475D-43C4-8187-26CA-A6938F8A4227}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8134475D-43C4-8187-26CA-A6938F8A4227}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8134475D-43C4-8187-26CA-A6938F8A4227}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{39BD3362-FBB9-D391-C258-42CE4890B5B9} = {5F23D03F-C644-8F64-0B15-C539DEA5AB40}
+		{8134475D-43C4-8187-26CA-A6938F8A4227} = {39BD3362-FBB9-D391-C258-42CE4890B5B9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3CC6DBA2-4F53-4A6B-B268-79B8B04F9841}
+	EndGlobalSection
+EndGlobal
